@@ -1,0 +1,210 @@
+{
+  "version": 1,
+  "hash": "2e85250a",
+  "previous": null,
+  "audio": false,
+  "published": false,
+  "clips": [
+    {
+      "id": "no-answer",
+      "text": "להזמנה במענה האוטומטי הקש 1. לבירור על הזמנה קיימת הקש 9.",
+      "hash": "27835d31",
+      "version": 1,
+      "status": "audio",
+      "file": "no-answer-27835d31"
+    },
+    {
+      "id": "size",
+      "text": "למגש M הקישו 1. למגש L הקישו 2. למגש XL הקישו 3.",
+      "hash": "ed8a53e3",
+      "version": 1,
+      "status": "saved",
+      "file": "size-ed8a53e3"
+    },
+    {
+      "id": "qty-carton",
+      "text": "בכל קרטון יש 8 מגשים , כמה קרטונים להזמין ? הקישו את המספר",
+      "hash": "dace9d42",
+      "version": 1,
+      "status": "saved",
+      "file": "qty-carton-dace9d42"
+    },
+    {
+      "id": "qty-tray",
+      "text": "כמה מגשים להזמין ? הקישו את המספר.",
+      "hash": "f4c9adff",
+      "version": 1,
+      "status": "saved",
+      "file": "qty-tray-f4c9adff"
+    },
+    {
+      "id": "confirm",
+      "text": "להוספת מגשים להזמנה הקישו 3. לאישור ההזמנה הקישו 4.",
+      "hash": "f238ebf2",
+      "version": 1,
+      "status": "saved",
+      "file": "confirm-f238ebf2"
+    },
+    {
+      "id": "saved",
+      "text": "ההזמנה נקלטה ועברה לטיפול. תודה!",
+      "hash": "6fd66187",
+      "version": 1,
+      "status": "saved",
+      "file": "saved-6fd66187"
+    },
+    {
+      "id": "cancel",
+      "text": "ההזמנה בוטלה.",
+      "hash": "786c9aff",
+      "version": 1,
+      "status": "saved",
+      "file": "cancel-786c9aff"
+    },
+    {
+      "id": "secretary",
+      "text": "מעבירים אתכם למזכירה.",
+      "hash": "c180042f",
+      "version": 1,
+      "status": "saved",
+      "file": "secretary-c180042f"
+    },
+    {
+      "id": "wait",
+      "text": "אנא המתינו. המזכירה תענה בהקדם.\n\nלהזמנה במענה האוטומטי הקישו 9.\nאו המתינו .\n המתנה נעימה ,",
+      "hash": "99183962",
+      "version": 1,
+      "status": "saved",
+      "file": "wait-99183962"
+    },
+    {
+      "id": "min",
+      "text": "הכמות קטנה מהמינימום נסו שוב",
+      "hash": "07f776ab",
+      "version": 1,
+      "status": "saved",
+      "file": "min-07f776ab"
+    },
+    {
+      "id": "qty-carton-m",
+      "text": "בכל קרטון יש 8 מגשים , כמה קרטונים להזמין ? הקישו את המספר",
+      "hash": "dace9d42",
+      "version": 1,
+      "status": "saved",
+      "file": "qty-carton-m-dace9d42"
+    },
+    {
+      "id": "qty-tray-m",
+      "text": "כמה מגשים להזמין ? הקישו את המספר.",
+      "hash": "f4c9adff",
+      "version": 1,
+      "status": "saved",
+      "file": "qty-tray-m-f4c9adff"
+    },
+    {
+      "id": "qty-carton-l",
+      "text": "בכל קרטון יש 8 מגשים , כמה קרטונים להזמין ? הקישו את המספר",
+      "hash": "dace9d42",
+      "version": 1,
+      "status": "saved",
+      "file": "qty-carton-l-dace9d42"
+    },
+    {
+      "id": "qty-tray-l",
+      "text": "כמה מגשים להזמין ? הקישו את המספר.",
+      "hash": "f4c9adff",
+      "version": 1,
+      "status": "saved",
+      "file": "qty-tray-l-f4c9adff"
+    },
+    {
+      "id": "qty-carton-x",
+      "text": "בכל קרטון יש 8 מגשים , כמה קרטונים להזמין ? הקישו את המספר",
+      "hash": "dace9d42",
+      "version": 1,
+      "status": "saved",
+      "file": "qty-carton-x-dace9d42"
+    },
+    {
+      "id": "qty-tray-x",
+      "text": "כמה מגשים להזמין ? הקישו את המספר.",
+      "hash": "f4c9adff",
+      "version": 1,
+      "status": "saved",
+      "file": "qty-tray-x-f4c9adff"
+    },
+    {
+      "id": "min-1",
+      "text": "הכמות קטנה מהמינימום נסו שוב",
+      "hash": "07f776ab",
+      "version": 1,
+      "status": "saved",
+      "file": "min-1-07f776ab"
+    },
+    {
+      "id": "min-2",
+      "text": "הכמות קטנה מהמינימום נסו שוב",
+      "hash": "07f776ab",
+      "version": 1,
+      "status": "saved",
+      "file": "min-2-07f776ab"
+    },
+    {
+      "id": "min-3",
+      "text": "הכמות קטנה מהמינימום נסו שוב",
+      "hash": "07f776ab",
+      "version": 1,
+      "status": "saved",
+      "file": "min-3-07f776ab"
+    },
+    {
+      "id": "min-8",
+      "text": "הכמות קטנה מהמינימום נסו שוב",
+      "hash": "07f776ab",
+      "version": 1,
+      "status": "saved",
+      "file": "min-8-07f776ab"
+    },
+    {
+      "id": "min-10",
+      "text": "הכמות קטנה מהמינימום נסו שוב",
+      "hash": "07f776ab",
+      "version": 1,
+      "status": "saved",
+      "file": "min-10-07f776ab"
+    },
+    {
+      "id": "min-13",
+      "text": "הכמות קטנה מהמינימום נסו שוב",
+      "hash": "07f776ab",
+      "version": 1,
+      "status": "saved",
+      "file": "min-13-07f776ab"
+    },
+    {
+      "id": "min-20",
+      "text": "הכמות קטנה מהמינימום נסו שוב",
+      "hash": "07f776ab",
+      "version": 1,
+      "status": "saved",
+      "file": "min-20-07f776ab"
+    },
+    {
+      "id": "min-50",
+      "text": "הכמות קטנה מהמינימום נסו שוב",
+      "hash": "07f776ab",
+      "version": 1,
+      "status": "saved",
+      "file": "min-50-07f776ab"
+    },
+    {
+      "id": "min-100",
+      "text": "הכמות קטנה מהמינימום נסו שוב",
+      "hash": "07f776ab",
+      "version": 1,
+      "status": "saved",
+      "file": "min-100-07f776ab"
+    }
+  ],
+  "stopped": "units"
+}
